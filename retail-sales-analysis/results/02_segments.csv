@@ -1,0 +1,13 @@
+region,category,orders,net_revenue,margin_pct
+West,Electronics,99,37029.57,33.98
+North,Electronics,99,36288.1,32.22
+East,Electronics,107,34466.05,32.72
+South,Electronics,89,32553.08,34.71
+East,Home,106,12159.27,31.71
+South,Home,94,12027.39,36.48
+North,Home,98,11442.81,33.74
+West,Home,104,11188.34,32.74
+North,Accessories,87,4670.26,32.39
+South,Accessories,88,4519.09,34.11
+West,Accessories,88,4352.81,32.73
+East,Accessories,80,4309.44,33.55

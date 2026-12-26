@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 518" role="img" aria-label="Monthly net revenue (USD)">
+<rect width="800" height="518" rx="14" fill="#101f35"/>
+<text x="28" y="42" fill="#f2f7fb" font-family="Arial,sans-serif" font-size="24" font-weight="bold">Monthly net revenue (USD)</text>
+<text x="28" y="85" fill="#d5e5ee" font-family="Arial,sans-serif" font-size="15">2025-01</text>
+<rect x="155" y="68" width="277.4" height="23" rx="4" fill="#37c7b5"/>
+<text x="442.4" y="85" fill="#d5e5ee" font-family="Arial,sans-serif" font-size="14">14,154.91</text>
+<text x="28" y="119" fill="#d5e5ee" font-family="Arial,sans-serif" font-size="15">2025-02</text>
+<rect x="155" y="102" width="333.3" height="23" rx="4" fill="#37c7b5"/>
+<text x="498.3" y="119" fill="#d5e5ee" font-family="Arial,sans-serif" font-size="14">17,005.35</text>
+<text x="28" y="153" fill="#d5e5ee" font-family="Arial,sans-serif" font-size="15">2025-03</text>
+<rect x="155" y="136" width="372.9" height="23" rx="4" fill="#37c7b5"/>
+<text x="537.9" y="153" fill="#d5e5ee" font-family="Arial,sans-serif" font-size="14">19,023.85</text>
+<text x="28" y="187" fill="#d5e5ee" font-family="Arial,sans-serif" font-size="15">2025-04</text>
+<rect x="155" y="170" width="257.8" height="23" rx="4" fill="#37c7b5"/>
+<text x="422.8" y="187" fill="#d5e5ee" font-family="Arial,sans-serif" font-size="14">13,152.22</text>
+<text x="28" y="221" fill="#d5e5ee" font-family="Arial,sans-serif" font-size="15">2025-05</text>
+<rect x="155" y="204" width="348.4" height="23" rx="4" fill="#37c7b5"/>
+<text x="513.4" y="221" fill="#d5e5ee" font-family="Arial,sans-serif" font-size="14">17,774.04</text>
+<text x="28" y="255" fill="#d5e5ee" font-family="Arial,sans-serif" font-size="15">2025-06</text>
+<rect x="155" y="238" width="350.9" height="23" rx="4" fill="#37c7b5"/>
+<text x="515.9" y="255" fill="#d5e5ee" font-family="Arial,sans-serif" font-size="14">17,900.66</text>
+<text x="28" y="289" fill="#d5e5ee" font-family="Arial,sans-serif" font-size="15">2025-07</text>
+<rect x="155" y="272" width="375.9" height="23" rx="4" fill="#37c7b5"/>
+<text x="540.9" y="289" fill="#d5e5ee" font-family="Arial,sans-serif" font-size="14">19,176.83</text>
+<text x="28" y="323" fill="#d5e5ee" font-family="Arial,sans-serif" font-size="15">2025-08</text>
+<rect x="155" y="306" width="321.6" height="23" rx="4" fill="#37c7b5"/>
+<text x="486.6" y="323" fill="#d5e5ee" font-family="Arial,sans-serif" font-size="14">16,406.51</text>
+<text x="28" y="357" fill="#d5e5ee" font-family="Arial,sans-serif" font-size="15">2025-09</text>
+<rect x="155" y="340" width="350.3" height="23" rx="4" fill="#37c7b5"/>
+<text x="515.3" y="357" fill="#d5e5ee" font-family="Arial,sans-serif" font-size="14">17,870.07</text>
+<text x="28" y="391" fill="#d5e5ee" font-family="Arial,sans-serif" font-size="15">2025-10</text>
+<rect x="155" y="374" width="373.8" height="23" rx="4" fill="#37c7b5"/>
+<text x="538.8" y="391" fill="#d5e5ee" font-family="Arial,sans-serif" font-size="14">19,070.66</text>
+<text x="28" y="425" fill="#d5e5ee" font-family="Arial,sans-serif" font-size="15">2025-11</text>
+<rect x="155" y="408" width="347.6" height="23" rx="4" fill="#37c7b5"/>
+<text x="512.6" y="425" fill="#d5e5ee" font-family="Arial,sans-serif" font-size="14">17,736.77</text>
+<text x="28" y="459" fill="#d5e5ee" font-family="Arial,sans-serif" font-size="15">2025-12</text>
+<rect x="155" y="442" width="308.4" height="23" rx="4" fill="#37c7b5"/>
+<text x="473.4" y="459" fill="#d5e5ee" font-family="Arial,sans-serif" font-size="14">15,734.34</text>
+</svg>
