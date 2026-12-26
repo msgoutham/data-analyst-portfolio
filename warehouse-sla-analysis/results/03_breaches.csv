@@ -1,0 +1,7 @@
+warehouse,priority,breaches,avg_breach_hours
+East,Express,122,2.25
+East,Standard,116,4.79
+South,Standard,71,4.4
+Central,Standard,67,3.93
+South,Express,42,1.31
+Central,Express,37,1.2

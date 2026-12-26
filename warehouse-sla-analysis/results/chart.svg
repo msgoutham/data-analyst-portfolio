@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 212" role="img" aria-label="On-time dispatch rate (%)">
+<rect width="800" height="212" rx="14" fill="#101f35"/>
+<text x="28" y="42" fill="#f2f7fb" font-family="Arial,sans-serif" font-size="24" font-weight="bold">On-time dispatch rate (%)</text>
+<text x="28" y="85" fill="#d5e5ee" font-family="Arial,sans-serif" font-size="15">East</text>
+<rect x="155" y="68" width="249.6" height="23" rx="4" fill="#37c7b5"/>
+<text x="414.6" y="85" fill="#d5e5ee" font-family="Arial,sans-serif" font-size="14">50.93</text>
+<text x="28" y="119" fill="#d5e5ee" font-family="Arial,sans-serif" font-size="15">Central</text>
+<rect x="155" y="102" width="382.7" height="23" rx="4" fill="#37c7b5"/>
+<text x="547.7" y="119" fill="#d5e5ee" font-family="Arial,sans-serif" font-size="14">78.11</text>
+<text x="28" y="153" fill="#d5e5ee" font-family="Arial,sans-serif" font-size="15">South</text>
+<rect x="155" y="136" width="387.4" height="23" rx="4" fill="#37c7b5"/>
+<text x="552.4" y="153" fill="#d5e5ee" font-family="Arial,sans-serif" font-size="14">79.07</text>
+</svg>

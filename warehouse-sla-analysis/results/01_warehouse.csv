@@ -1,0 +1,4 @@
+warehouse,shipments,on_time,sla_pct,avg_dispatch_hours
+East,485,247,50.93,17.09
+Central,475,371,78.11,14.47
+South,540,427,79.07,14.38
